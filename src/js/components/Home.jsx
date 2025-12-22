@@ -48,9 +48,7 @@ const Home = () => {
     }
   };
 
-  // ------------------------
-  // 4️⃣ Delete a task
-  // ------------------------
+
   const handleDeleteTask = async (taskId) => {
     try {
       await fetch(`https://playground.4geeks.com/todo/todos/${taskId}`, {
@@ -77,7 +75,7 @@ const Home = () => {
       });
 
       setTasks([]);
-      
+
 
       await fetch(`https://playground.4geeks.com/todo/users/${selectedUser}`, {
         method: "POST",
