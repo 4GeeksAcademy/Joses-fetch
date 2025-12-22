@@ -77,6 +77,7 @@ const Home = () => {
       });
 
       setTasks([]);
+      
 
       await fetch(`https://playground.4geeks.com/todo/users/${selectedUser}`, {
         method: "POST",
@@ -88,7 +89,7 @@ const Home = () => {
 
   return (
     <div className="container col-4 mt-5">
-      <h1>TODO App</h1>
+      <h1>TODO App{selectedUser}</h1>
 
       {/* Select user */}
       <select
